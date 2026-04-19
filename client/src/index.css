@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0a0c13;
+  --color-bg-secondary: #111420;
+  --color-bg-tertiary: #1a1e2e;
+  --color-bg-card: #151929;
+  --color-bg-elevated: #1c2035;
+  --color-bg-hover: #222840;
+  --color-border-primary: #1e2438;
+  --color-border-subtle: #171c2d;
+  --color-border-accent: #2a3150;
+  --color-text-primary: #e4e7f0;
+  --color-text-secondary: #8891ab;
+  --color-text-muted: #505a78;
+  --color-text-dim: #3a4260;
+  --color-status-good: #34d399;
+  --color-status-monitoring: #60a5fa;
+  --color-status-warning: #fbbf24;
+  --color-status-critical: #f87171;
+  --color-status-offline: #64748b;
+  --color-accent-blue: #3b82f6;
+  --color-accent-purple: #8b5cf6;
+  --color-accent-cyan: #22d3ee;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-accent);
+  border-radius: 10px;
+}
+
+@keyframes pulse-amber {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.3); }
+  50% { box-shadow: 0 0 20px 4px rgba(251, 191, 36, 0.12); }
+}
+
+@keyframes pulse-red {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(248, 113, 113, 0.3); }
+  50% { box-shadow: 0 0 24px 6px rgba(248, 113, 113, 0.15); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-in-right {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes glow-breathe {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+.animate-slide-right {
+  animation: slide-in-right 0.3s ease-out;
+}
+
+.pulse-warning {
+  animation: pulse-amber 2.5s ease-in-out infinite;
+}
+
+.pulse-critical {
+  animation: pulse-red 2s ease-in-out infinite;
+}
+
+.glow-breathe {
+  animation: glow-breathe 3s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: linear-gradient(135deg, rgba(21, 25, 41, 0.95), rgba(17, 20, 32, 0.98));
+  backdrop-filter: blur(12px);
+}

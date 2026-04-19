@@ -1,0 +1,22 @@
+{
+  "name": "eagle-eye",
+  "version": "1.0.0",
+  "description": "Eagle Eye — Emergency Response Dashboard for Columbus Highway Camera Monitoring",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "emergency-response",
+    "dashboard",
+    "traffic-monitoring"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
